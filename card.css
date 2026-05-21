@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a11cb,#2575fc);
+}
+.profile-card{
+    width: 360px;
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.profile-img{
+    width: 140px;
+    height: 140px;
+    border-radius: 150%;
+    border: 5px solid #2575fc;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+h1{
+    color: #333;
+    margin-bottom: 10px;
+}
+.job{
+    color: #2575fc;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.bio{
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.skills-title{
+    margin-bottom: 10px;
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+.skills span{
+    background: #2575fc;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.btn{
+    display: inline-block;
+    background: #2575fc;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    transition: 0.4s;
+}
+.btn:hover{
+    background: #6a11cb;
+    transform: scale(1.1);
+}
+.social-links a{
+    text-decoration: none;
+    color: #2575fc;
+    margin: 10px;
+    font-weight: 18px;
+    font-weight: bold;
+}
+.social-links a:hover{
+    color: #6a11cb;
+}
